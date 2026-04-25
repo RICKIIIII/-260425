@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sketch</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+      body, html {
+        margin: 0;
+        padding: 0;
+        overflow: hidden; /* 隱藏捲軸，避免畫布撐開視窗 */
+      }
+      iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+        z-index: 0; /* 放置於最底層 */
+      }
+      canvas {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1; /* 放置於 iframe 上方 */
+        pointer-events: none; /* 讓滑鼠事件穿透畫布，使後方的 iframe 能被操作 */
+      }
+    </style>
+
+    <script src="../libraries/p5.min.js"></script>
+    <script src="../libraries/p5.sound.min.js"></script>
+  </head>
+
+  <body>
+    <iframe src="https://www.tku.edu.tw/"></iframe>
+    <script src="sketch.js"></script>
+  </body>
+</html>
